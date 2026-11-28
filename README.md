@@ -38,6 +38,9 @@
 - **Distinguishing unlearned from retrained models** - Mirror-model experiments distinguish tested unlearning outputs from retraining controls. The paper formalizes computational unlearning; its adversary-based target is stronger than agreement on a small set of utility metrics. [Brimhall et al. 2025](<https://arxiv.org/abs/2505.08138> "Mirror Mirror on the Wall, Have I Forgotten it All? A New Framework for Evaluating Machine Unlearning; arXiv").
 - **BatchNorm unlearning artifacts** - Recalibrating running statistics without changing weights raises forget-class accuracy by 19-78 points for six of nine methods on CIFAR-10/ResNet-18. GroupNorm controls remove this artifact; they do not establish successful data removal. [Kalani et al. 2026](<https://arxiv.org/abs/2609.08901v2> "The BatchNorm Illusion: Diagnosing Normalization Artifacts in Machine Unlearning Evaluation; NeurIPS").
 - **Features after unlearning** - Prediction agreement with retraining can break after a head update. Unlearning may need features absent from the original model, beyond resisting [retain-only relearning](#recovery-attacks-and-sequential-releases). Tested vision methods show feature mismatches and weaker transfer. [Dolgova et al. 2026](<https://arxiv.org/abs/2611.06681v1> "Do unlearning algorithms learn the right features?; arXiv").
+- **Calibrated unlearning tests** - Known-present, never-taught and frozen-layer controls expose disagreement between probes and relearning. In GPT-2 Small and Qwen3-0.6B synthetic-fact tests, all matched unlearned models suppress answer probabilities below the never-taught control. [Kaleem 2026](<https://arxiv.org/abs/2611.29285v1> "Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors; arXiv").
+
+For attempts to recover removed information, see [recovery attacks and sequential releases](#recovery-attacks-and-sequential-releases).
 
 ## Recovery attacks and sequential releases
 
